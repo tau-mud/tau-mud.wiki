@@ -18,6 +18,13 @@ Information about the active connection is stored in the connections `metadata`.
 the user's connection, such as their ip address or their client configuration, but also includes information about
 how their connection interactions should be processed .i.e. the current controller that is handling their input.
 
+### Actions
+| Action | Params | Override? | Privacy | Description |
+| ------ | ------ | --------- | ------- | ----------- |
+| `deleteMetadata` | IDeleteMetadataActionParams | Yes | `public` | Delete the metadata for a connection. |
+| `getAllMetadata` | IGetAllMetadataActionParams | Yes | `public` | Get all metadata for a connection. |
+| `getMetadata` | IGetMetadataActionParams | Yes | `public` | Get a specific metadata value for a connection. |
+
 ## Hierarchy
 
 - [`Base`](../wiki/@tau-mud.core.service.Base)<[`IPortalSettings`](../wiki/@tau-mud.portal.IPortalSettings)\>
@@ -212,7 +219,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:112](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L112)
+[tau-mud/packages/portal/src/Portal/Portal.ts:119](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L119)
 
 ___
 
@@ -266,13 +273,6 @@ export defualt Configure("portal", {
     }
 })
 ```
-
-### Actions
-| Action | Params | Override? | Privacy | Description |
-| ------ | ------ | --------- | ------- | ----------- |
-| `deleteMetadata` | IDeleteMetadataActionParams | Yes | `public` | Delete the metadata for a connection. |
-| `getAllMetadata` | IGetAllMetadataActionParams | Yes | `public` | Get all metadata for a connection. |
-| `getMetadata` | IGetMetadataActionParams | Yes | `public` | Get a specific metadata value for a connection. |
 
 #### Type declaration
 
