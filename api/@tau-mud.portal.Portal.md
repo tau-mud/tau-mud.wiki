@@ -2,37 +2,7 @@
 
 [@tau-mud/portal](../wiki/@tau-mud.portal).Portal
 
-A Tau MUD Service is a Moleculer Service designed to be loaded within a Tau MUD Engine based game.
-
-### Settings
-Defining the settings for a Tau MUD Engine `Service` defines the default settings. They can be overridden by
-overriding the `settings.services.<service-name>` object in the Tau MUD Engine configuration, and the service
-`settings` object will be extended using `defaultsDeep`. Example:
-
-```typescript
-import {Service} from "@tau-mud/core";
-
-export class MyService extends Service {
-   name = "my-service";
-   settings = {
-     mySetting: "default value"
-     myOtherSetting: "default value"
-   }
-}
-
-// portal.config.ts
-import { Configure } from "@tau-mud/core";
-
-export default Configure("portal", {
-    settings: {
-      services: {
-        "my-service": {
-           mySetting: "overridden value"
-        }
-     }
-  }
-}
-```
+The Portal mixin provides the base Portal functionality. This service should be mixed into Portal implementations.
 
 ## Hierarchy
 
@@ -228,7 +198,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:92](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L92)
+[tau-mud/packages/portal/src/Portal/Portal.ts:97](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L97)
 
 ___
 
@@ -276,7 +246,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:94](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L94)
+[tau-mud/packages/portal/src/Portal/Portal.ts:99](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L99)
 
 ___
 
@@ -390,7 +360,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:114](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L114)
+[tau-mud/packages/portal/src/Portal/Portal.ts:119](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L119)
 
 ___
 
@@ -439,7 +409,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:98](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L98)
+[tau-mud/packages/portal/src/Portal/Portal.ts:103](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L103)
 
 ___
 
@@ -459,7 +429,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:134](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L134)
+[tau-mud/packages/portal/src/Portal/Portal.ts:139](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L139)
 
 ___
 
@@ -479,7 +449,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:147](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L147)
+[tau-mud/packages/portal/src/Portal/Portal.ts:152](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L152)
 
 ___
 
@@ -499,7 +469,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:161](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L161)
+[tau-mud/packages/portal/src/Portal/Portal.ts:166](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L166)
 
 ___
 
@@ -816,7 +786,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:188](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L188)
+[tau-mud/packages/portal/src/Portal/Portal.ts:193](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L193)
 
 ___
 
@@ -836,7 +806,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:230](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L230)
+[tau-mud/packages/portal/src/Portal/Portal.ts:235](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L235)
 
 ___
 
@@ -856,7 +826,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:256](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L256)
+[tau-mud/packages/portal/src/Portal/Portal.ts:261](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L261)
 
 ___
 
@@ -876,7 +846,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:267](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L267)
+[tau-mud/packages/portal/src/Portal/Portal.ts:272](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L272)
 
 ___
 
@@ -920,7 +890,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:277](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L277)
+[tau-mud/packages/portal/src/Portal/Portal.ts:282](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L282)
 
 ___
 
@@ -940,7 +910,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:326](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L326)
+[tau-mud/packages/portal/src/Portal/Portal.ts:331](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L331)
 
 ___
 
@@ -988,7 +958,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:352](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L352)
+[tau-mud/packages/portal/src/Portal/Portal.ts:357](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L357)
 
 ___
 
@@ -1008,7 +978,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:366](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L366)
+[tau-mud/packages/portal/src/Portal/Portal.ts:371](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L371)
 
 ___
 
@@ -1028,7 +998,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:388](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L388)
+[tau-mud/packages/portal/src/Portal/Portal.ts:393](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L393)
 
 ___
 
