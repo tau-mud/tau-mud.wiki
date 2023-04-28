@@ -381,11 +381,13 @@ ___
 
 ▸ **deleteMetadata**(`ctx`): `void`
 
+Override this action with the Portal specific method of deleting metadata.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `ctx` | `Context`<`IDeleteMetadataActionParams`, {}, `GenericObject`\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ctx` | `Context`<`IDeleteMetadataActionParams`, {}, `GenericObject`\> | The delete metadata action context. |
 
 #### Returns
 
@@ -393,7 +395,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:156](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L156)
+[tau-mud/packages/portal/src/Portal/Portal.ts:162](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L162)
 
 ___
 
