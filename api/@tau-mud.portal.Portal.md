@@ -267,6 +267,13 @@ export defualt Configure("portal", {
 })
 ```
 
+### Actions
+| Action | Params | Override? | Privacy | Description |
+| ------ | ------ | --------- | ------- | ----------- |
+| `deleteMetadata` | IDeleteMetadataActionParams | Yes | `public` | Delete the metadata for a connection. |
+| `getAllMetadata` | IGetAllMetadataActionParams | Yes | `public` | Get all metadata for a connection. |
+| `getMetadata` | IGetMetadataActionParams | Yes | `public` | Get a specific metadata value for a connection. |
+
 #### Type declaration
 
 | Name | Type |
@@ -279,7 +286,7 @@ export defualt Configure("portal", {
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:133](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L133)
+[tau-mud/packages/portal/src/Portal/Portal.ts:140](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L140)
 
 ___
 
@@ -383,12 +390,6 @@ ___
 
 Override this action with the Portal specific method of deleting metadata.
 
-### Action
-- `<portal>.metadata.delete`
-
-### Params
-- `id` String - The id of the connection to delete metadata for.
-
 #### Parameters
 
 | Name | Type | Description |
@@ -401,7 +402,7 @@ Override this action with the Portal specific method of deleting metadata.
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:171](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L171)
+[tau-mud/packages/portal/src/Portal/Portal.ts:173](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L173)
 
 ___
 
@@ -452,7 +453,7 @@ The error hook is used to ensure the client is notified if an error occurs while
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:143](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L143)
+[tau-mud/packages/portal/src/Portal/Portal.ts:150](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L150)
 
 ___
 
@@ -464,9 +465,9 @@ Override this action with the Portal specific method of getting all metadata for
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `ctx` | `Context`<[`IPortalActionParams`](../wiki/@tau-mud.portal.IPortalActionParams), {}, `GenericObject`\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ctx` | `Context`<[`IPortalActionParams`](../wiki/@tau-mud.portal.IPortalActionParams), {}, `GenericObject`\> | context for the get all metadata action. |
 
 #### Returns
 
@@ -474,7 +475,7 @@ Override this action with the Portal specific method of getting all metadata for
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:196](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L196)
+[tau-mud/packages/portal/src/Portal/Portal.ts:198](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L198)
 
 ___
 
@@ -482,11 +483,13 @@ ___
 
 ▸ **getMetadata**(`ctx`): `Promise`<`void`\>
 
+Override this action with the Portal specific method of getting a specific metadata property for a connection.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `ctx` | `Context`<[`IPortalActionParams`](../wiki/@tau-mud.portal.IPortalActionParams), {}, `GenericObject`\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ctx` | `Context`<[`IPortalActionParams`](../wiki/@tau-mud.portal.IPortalActionParams), {}, `GenericObject`\> | context for the get metadata action. |
 
 #### Returns
 
@@ -494,7 +497,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:209](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L209)
+[tau-mud/packages/portal/src/Portal/Portal.ts:216](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L216)
 
 ___
 
@@ -514,7 +517,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:223](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L223)
+[tau-mud/packages/portal/src/Portal/Portal.ts:230](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L230)
 
 ___
 
@@ -831,7 +834,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:250](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L250)
+[tau-mud/packages/portal/src/Portal/Portal.ts:257](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L257)
 
 ___
 
@@ -851,7 +854,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:292](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L292)
+[tau-mud/packages/portal/src/Portal/Portal.ts:299](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L299)
 
 ___
 
@@ -871,7 +874,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:318](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L318)
+[tau-mud/packages/portal/src/Portal/Portal.ts:325](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L325)
 
 ___
 
@@ -891,7 +894,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:329](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L329)
+[tau-mud/packages/portal/src/Portal/Portal.ts:336](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L336)
 
 ___
 
@@ -935,7 +938,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:339](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L339)
+[tau-mud/packages/portal/src/Portal/Portal.ts:346](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L346)
 
 ___
 
@@ -955,7 +958,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:388](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L388)
+[tau-mud/packages/portal/src/Portal/Portal.ts:395](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L395)
 
 ___
 
@@ -1003,7 +1006,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:414](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L414)
+[tau-mud/packages/portal/src/Portal/Portal.ts:421](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L421)
 
 ___
 
@@ -1023,7 +1026,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:428](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L428)
+[tau-mud/packages/portal/src/Portal/Portal.ts:435](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L435)
 
 ___
 
@@ -1043,7 +1046,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:450](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L450)
+[tau-mud/packages/portal/src/Portal/Portal.ts:457](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L457)
 
 ___
 
