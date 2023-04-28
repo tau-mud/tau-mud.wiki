@@ -1,8 +1,8 @@
 # Interface: IPortalDeleteMetadataActionParams
 
-[@tau-mud/portal](../wiki/@tau-mud.portal).IPortalDeleteMetadataActionParams
+[@tau-mud/portal](../wiki/@tau-mud.portal).[portal](../wiki/@tau-mud.portal.portal).IPortalDeleteMetadataActionParams
 
-The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `deleteMetadata` action.
+The parameters for the [Base](../wiki/@tau-mud.portal.portal.Base) `deleteMetadata` action.
 
 ## Hierarchy
 
@@ -14,8 +14,8 @@ The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `deleteMetadata`
 
 ### Properties
 
-- [id](../wiki/@tau-mud.portal.IPortalDeleteMetadataActionParams#id)
-- [key](../wiki/@tau-mud.portal.IPortalDeleteMetadataActionParams#key)
+- [id](../wiki/@tau-mud.portal.portal.IPortalDeleteMetadataActionParams#id)
+- [key](../wiki/@tau-mud.portal.portal.IPortalDeleteMetadataActionParams#key)
 
 ## Properties
 

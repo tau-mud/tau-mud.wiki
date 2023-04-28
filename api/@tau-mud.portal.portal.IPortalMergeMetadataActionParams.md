@@ -1,8 +1,8 @@
 # Interface: IPortalMergeMetadataActionParams
 
-[@tau-mud/portal](../wiki/@tau-mud.portal).IPortalMergeMetadataActionParams
+[@tau-mud/portal](../wiki/@tau-mud.portal).[portal](../wiki/@tau-mud.portal.portal).IPortalMergeMetadataActionParams
 
-The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `mergeMetadata` action.
+The parameters for the [Base](../wiki/@tau-mud.portal.portal.Base) `mergeMetadata` action.
 
 ## Hierarchy
 
@@ -14,8 +14,8 @@ The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `mergeMetadata` 
 
 ### Properties
 
-- [data](../wiki/@tau-mud.portal.IPortalMergeMetadataActionParams#data)
-- [id](../wiki/@tau-mud.portal.IPortalMergeMetadataActionParams#id)
+- [data](../wiki/@tau-mud.portal.portal.IPortalMergeMetadataActionParams#data)
+- [id](../wiki/@tau-mud.portal.portal.IPortalMergeMetadataActionParams#id)
 
 ## Properties
 

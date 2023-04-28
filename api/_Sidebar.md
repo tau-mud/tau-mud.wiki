@@ -10,3 +10,4 @@
 ### Namespaces
 
 - [service](../wiki/@tau-mud.core.service)
+- [portal](../wiki/@tau-mud.portal.portal)

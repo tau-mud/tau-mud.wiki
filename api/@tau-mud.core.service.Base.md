@@ -46,7 +46,7 @@ export default Configure("portal", {
 
   ↳ **`Base`**
 
-  ↳↳ [`Portal`](../wiki/@tau-mud.portal.Portal)
+  ↳↳ [`Base`](../wiki/@tau-mud.portal.portal.Base)
 
 ## Table of contents
 

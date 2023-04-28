@@ -1,8 +1,8 @@
 # Interface: IPortalWriteActionParams
 
-[@tau-mud/portal](../wiki/@tau-mud.portal).IPortalWriteActionParams
+[@tau-mud/portal](../wiki/@tau-mud.portal).[portal](../wiki/@tau-mud.portal.portal).IPortalWriteActionParams
 
-The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `write` actions.
+The parameters for the [Base](../wiki/@tau-mud.portal.portal.Base) `write` actions.
 
 ## Hierarchy
 
@@ -14,8 +14,8 @@ The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `write` actions.
 
 ### Properties
 
-- [data](../wiki/@tau-mud.portal.IPortalWriteActionParams#data)
-- [id](../wiki/@tau-mud.portal.IPortalWriteActionParams#id)
+- [data](../wiki/@tau-mud.portal.portal.IPortalWriteActionParams#data)
+- [id](../wiki/@tau-mud.portal.portal.IPortalWriteActionParams#id)
 
 ## Properties
 

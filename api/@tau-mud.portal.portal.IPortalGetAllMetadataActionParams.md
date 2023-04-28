@@ -1,8 +1,8 @@
 # Interface: IPortalGetAllMetadataActionParams
 
-[@tau-mud/portal](../wiki/@tau-mud.portal).IPortalGetAllMetadataActionParams
+[@tau-mud/portal](../wiki/@tau-mud.portal).[portal](../wiki/@tau-mud.portal.portal).IPortalGetAllMetadataActionParams
 
-The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `getAllMetadata` action.
+The parameters for the [Base](../wiki/@tau-mud.portal.portal.Base) `getAllMetadata` action.
 
 ## Hierarchy
 
@@ -14,7 +14,7 @@ The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `getAllMetadata`
 
 ### Properties
 
-- [id](../wiki/@tau-mud.portal.IPortalGetAllMetadataActionParams#id)
+- [id](../wiki/@tau-mud.portal.portal.IPortalGetAllMetadataActionParams#id)
 
 ## Properties
 

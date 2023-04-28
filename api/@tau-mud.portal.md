@@ -2,22 +2,9 @@
 
 ## Table of contents
 
-### Classes
+### Namespaces
 
-- [Portal](../wiki/@tau-mud.portal.Portal)
-
-### Interfaces
-
-- [IPortalActionParams](../wiki/@tau-mud.portal.IPortalActionParams)
-- [IPortalDeleteMetadataActionParams](../wiki/@tau-mud.portal.IPortalDeleteMetadataActionParams)
-- [IPortalGetAllMetadataActionParams](../wiki/@tau-mud.portal.IPortalGetAllMetadataActionParams)
-- [IPortalGetMetadataActionParams](../wiki/@tau-mud.portal.IPortalGetMetadataActionParams)
-- [IPortalMergeMetadataActionParams](../wiki/@tau-mud.portal.IPortalMergeMetadataActionParams)
-- [IPortalOnDataActionParams](../wiki/@tau-mud.portal.IPortalOnDataActionParams)
-- [IPortalSetControllerActionParams](../wiki/@tau-mud.portal.IPortalSetControllerActionParams)
-- [IPortalSetMetadataActionParams](../wiki/@tau-mud.portal.IPortalSetMetadataActionParams)
-- [IPortalSettings](../wiki/@tau-mud.portal.IPortalSettings)
-- [IPortalWriteActionParams](../wiki/@tau-mud.portal.IPortalWriteActionParams)
+- [portal](../wiki/@tau-mud.portal.portal)
 
 ### Variables
 

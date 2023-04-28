@@ -1,8 +1,8 @@
 # Interface: IPortalOnDataActionParams
 
-[@tau-mud/portal](../wiki/@tau-mud.portal).IPortalOnDataActionParams
+[@tau-mud/portal](../wiki/@tau-mud.portal).[portal](../wiki/@tau-mud.portal.portal).IPortalOnDataActionParams
 
-The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `onData` action.
+The parameters for the [Base](../wiki/@tau-mud.portal.portal.Base) `onData` action.
 
 ## Hierarchy
 
@@ -14,8 +14,8 @@ The parameters for the [Portal](../wiki/@tau-mud.portal.Portal) `onData` action.
 
 ### Properties
 
-- [data](../wiki/@tau-mud.portal.IPortalOnDataActionParams#data)
-- [id](../wiki/@tau-mud.portal.IPortalOnDataActionParams#id)
+- [data](../wiki/@tau-mud.portal.portal.IPortalOnDataActionParams#data)
+- [id](../wiki/@tau-mud.portal.portal.IPortalOnDataActionParams#id)
 
 ## Properties
 
