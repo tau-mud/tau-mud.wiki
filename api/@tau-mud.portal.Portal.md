@@ -7,23 +7,32 @@ the game. As each Portal may be uniquely designed to talk to a different type of
 the implementation to override the following actions to provide the necessary functionality:
 
 - [deleteMetadata](../wiki/@tau-mud.portal.Portal#deletemetadata)
-- `getAllMetadata`
-- `getMetadata`
-- `mergeMetadata`
-- `setMetadata`
-- `write`
+- [getAllMetadata](../wiki/@tau-mud.portal.Portal#getallmetadata)
+- [getMetadata](../wiki/@tau-mud.portal.Portal#getmetadata)
+- [mergeMetadata](../wiki/@tau-mud.portal.Portal#mergemetadata)
+- [setMetadata](../wiki/@tau-mud.portal.Portal#setmetadata)
+- [write](../wiki/@tau-mud.portal.Portal#write)`
 
 ### Understanding Metadata
 Information about the active connection is stored in the connections `metadata`. This may include information about
 the user's connection, such as their ip address or their client configuration, but also includes information about
 how their connection interactions should be processed .i.e. the current controller that is handling their input.
 
+### Settings
+| Setting | Type | Default | Description |
+| ------- | ---- | ------- | ----------- |
+| `defaultController` | `string` | `motd` | The name of the controller to use when a connection is first established. |
+
 ### Actions
 | Action | Params | Override? | Privacy | Description |
 | ------ | ------ | --------- | ------- | ----------- |
-| `deleteMetadata` | IDeleteMetadataActionParams | Yes | `public` | Delete the metadata for a connection. |
-| `getAllMetadata` | IGetAllMetadataActionParams | Yes | `public` | Get all metadata for a connection. |
-| `getMetadata` | IGetMetadataActionParams | Yes | `public` | Get a specific metadata value for a connection. |
+| {@link deleteMetadata} | {@link IDeleteMetadataActionParams} | Yes | `public` | Delete the metadata for a connection. This action will emit the `portal.metadata.deleted` event. |
+| {@link getAllMetadata} | {@link IGetAllMetadataActionParams} | Yes | `public` | Get all metadata for a connection. |
+| {@link getMetadata} | {@link IGetMetadataActionParams} | Yes | `public` | Get a specific metadata value for a connection. |
+| {@link mergeMetadata} | {@link IMergeMetadataActionParams} | Yes | `public` | Merge metadata for a connection. This action will emit the `portal.metadata.set` event for each key that was merged. |
+| {@link setMetadata} | {@link ISetMetadataActionParams} | Yes | `public` | Set metadata for a connection. This action will emit the `portal.metadata.set` event. |
+| {@link onConnect} | {@link IPortalActionParams} | Yes | `private` | Called when a connection is established. This action will emit the `portal.connected` event. |
+| {@link onData} | {@link IPortalOnDataActionParams} | No | `private` | Called when data is received from a connection. |
 
 ## Hierarchy
 
@@ -211,7 +220,7 @@ ___
 
 ### name
 
-• `Private` **name**: `string` = `"portal"`
+• **name**: `string` = `"portal"`
 
 #### Overrides
 
@@ -219,7 +228,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:119](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L119)
+[tau-mud/packages/portal/src/Portal/Portal.ts:125](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L125)
 
 ___
 
@@ -255,25 +264,6 @@ ___
 
 • **settings**: `Object`
 
-You can set the default controller for a portal by setting the `defaultController` property in the engine
-settings.
-
-**`Example`**
-
-```typescript
-// config/portal.config.ts
-import { Configure } from "@tau-mud/core";
-
-export defualt Configure("portal", {
-    unique: true,
-    settings: {
-        "telnet-portal": {
-            defaultController: "motd"
-        }
-    }
-})
-```
-
 #### Type declaration
 
 | Name | Type |
@@ -286,7 +276,7 @@ export defualt Configure("portal", {
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:140](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L140)
+[tau-mud/packages/portal/src/Portal/Portal.ts:126](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L126)
 
 ___
 
@@ -402,7 +392,7 @@ Override this action with the Portal specific method of deleting metadata.
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:173](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L173)
+[tau-mud/packages/portal/src/Portal/Portal.ts:159](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L159)
 
 ___
 
@@ -453,7 +443,7 @@ The error hook is used to ensure the client is notified if an error occurs while
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:150](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L150)
+[tau-mud/packages/portal/src/Portal/Portal.ts:136](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L136)
 
 ___
 
@@ -475,7 +465,7 @@ Override this action with the Portal specific method of getting all metadata for
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:198](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L198)
+[tau-mud/packages/portal/src/Portal/Portal.ts:184](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L184)
 
 ___
 
@@ -497,7 +487,7 @@ Override this action with the Portal specific method of getting a specific metad
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:216](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L216)
+[tau-mud/packages/portal/src/Portal/Portal.ts:202](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L202)
 
 ___
 
@@ -505,11 +495,13 @@ ___
 
 ▸ **mergeMetadata**(`ctx`): `Promise`<`void`\>
 
+Override this action with the Portal specific method of merging an object into the connections metadata
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `ctx` | `Context`<[`IPortalMergeMetadataActionParams`](../wiki/@tau-mud.portal.IPortalMergeMetadataActionParams), {}, `GenericObject`\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ctx` | `Context`<[`IPortalMergeMetadataActionParams`](../wiki/@tau-mud.portal.IPortalMergeMetadataActionParams), {}, `GenericObject`\> | context for the merge metadata action. |
 
 #### Returns
 
@@ -517,7 +509,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:230](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L230)
+[tau-mud/packages/portal/src/Portal/Portal.ts:221](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L221)
 
 ___
 
@@ -822,11 +814,13 @@ ___
 
 ▸ **onConnect**(`ctx`): `void`
 
+Override this action the Portal specific implementation of handling a new connection.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `ctx` | `Context`<[`IPortalActionParams`](../wiki/@tau-mud.portal.IPortalActionParams), {}, `GenericObject`\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ctx` | `Context`<[`IPortalActionParams`](../wiki/@tau-mud.portal.IPortalActionParams), {}, `GenericObject`\> | context for the set metadata action. |
 
 #### Returns
 
@@ -834,13 +828,17 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:257](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L257)
+[tau-mud/packages/portal/src/Portal/Portal.ts:253](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L253)
 
 ___
 
 ### onData
 
 ▸ **onData**(`ctx`): `Promise`<`void`\>
+
+This action is to be called when a client sends data to the server. The Portal implementation will be
+responsible for calling this action when data is received from the client socket. Data received will be passed
+to the controller for processing.
 
 #### Parameters
 
@@ -854,7 +852,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:299](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L299)
+[tau-mud/packages/portal/src/Portal/Portal.ts:302](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L302)
 
 ___
 
@@ -874,7 +872,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:325](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L325)
+[tau-mud/packages/portal/src/Portal/Portal.ts:328](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L328)
 
 ___
 
@@ -894,7 +892,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:336](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L336)
+[tau-mud/packages/portal/src/Portal/Portal.ts:339](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L339)
 
 ___
 
@@ -938,7 +936,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:346](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L346)
+[tau-mud/packages/portal/src/Portal/Portal.ts:349](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L349)
 
 ___
 
@@ -946,11 +944,13 @@ ___
 
 ▸ **setMetadata**(`ctx`): `void`
 
+Override this action with the Portal specific method of setting a specific metadata property for a connection.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `ctx` | `Context`<[`IPortalSetMetadataActionParams`](../wiki/@tau-mud.portal.IPortalSetMetadataActionParams), {}, `GenericObject`\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ctx` | `Context`<[`IPortalSetMetadataActionParams`](../wiki/@tau-mud.portal.IPortalSetMetadataActionParams), {}, `GenericObject`\> | context for the set metadata action. |
 
 #### Returns
 
@@ -958,7 +958,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:395](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L395)
+[tau-mud/packages/portal/src/Portal/Portal.ts:403](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L403)
 
 ___
 
@@ -1006,7 +1006,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:421](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L421)
+[tau-mud/packages/portal/src/Portal/Portal.ts:429](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L429)
 
 ___
 
@@ -1026,7 +1026,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:435](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L435)
+[tau-mud/packages/portal/src/Portal/Portal.ts:443](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L443)
 
 ___
 
@@ -1046,7 +1046,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Portal/Portal.ts:457](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L457)
+[tau-mud/packages/portal/src/Portal/Portal.ts:465](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Portal/Portal.ts#L465)
 
 ___
 
