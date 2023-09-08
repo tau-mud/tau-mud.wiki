@@ -1,16 +1,18 @@
 # Namespace: config
 
+[@tau-mud/core](../wiki/@tau-mud.core).config
+
 ## Table of contents
 
 ### Interfaces
 
-- [IPlugin](../wiki/config.IPlugin)
-- [ITauOptions](../wiki/config.ITauOptions)
-- [ITauSettings](../wiki/config.ITauSettings)
+- [IPlugin](../wiki/@tau-mud.core.config.IPlugin)
+- [ITauOptions](../wiki/@tau-mud.core.config.ITauOptions)
+- [ITauSettings](../wiki/@tau-mud.core.config.ITauSettings)
 
 ### Functions
 
-- [Configure](../wiki/config#configure)
+- [Configure](../wiki/@tau-mud.core.config#configure)
 
 ## Functions
 
@@ -25,7 +27,7 @@ Configure a Tau MUD process.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `nodeID` | `string` | The node ID of the process. If the `unique` option is set to `true`, the nodeID will remain unchanged this will enforce only a single copy of the process to run on the same cluster. If the `unique` option is set to `false` or is not set, the nodeID will be appended with the process ID of the current process. This will allow multiple copies of the process to run on the same cluster. |
-| `...optionsList` | [`ITauOptions`](../wiki/config.ITauOptions)[] | - |
+| `...optionsList` | [`ITauOptions`](../wiki/@tau-mud.core.config.ITauOptions)[] | - |
 
 #### Returns
 

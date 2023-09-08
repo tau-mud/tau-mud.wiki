@@ -1,6 +1,6 @@
 # Interface: ITauSettings
 
-[config](../wiki/config).ITauSettings
+[@tau-mud/core](../wiki/@tau-mud.core).[config](../wiki/@tau-mud.core.config).ITauSettings
 
 The Tau MUD Engine settings.
 
@@ -8,7 +8,7 @@ The Tau MUD Engine settings.
 
 ### Properties
 
-- [services](../wiki/config.ITauSettings#services)
+- [services](../wiki/@tau-mud.core.config.ITauSettings#services)
 
 ## Properties
 

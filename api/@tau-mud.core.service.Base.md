@@ -1,6 +1,6 @@
 # Class: Base<S\>
 
-[service](../wiki/service).Base
+[@tau-mud/core](../wiki/@tau-mud.core).[service](../wiki/@tau-mud.core.service).Base
 
 A Tau MUD Service is a Moleculer Service designed to be loaded within a Tau MUD Engine based game.
 
@@ -50,44 +50,44 @@ export default config.Configure("portal", {
 
 ### Constructors
 
-- [constructor](../wiki/service.Base#constructor)
+- [constructor](../wiki/@tau-mud.core.service.Base#constructor)
 
 ### Properties
 
-- [Promise](../wiki/service.Base#promise)
-- [actions](../wiki/service.Base#actions)
-- [broker](../wiki/service.Base#broker)
-- [dependencies](../wiki/service.Base#dependencies)
-- [fullName](../wiki/service.Base#fullname)
-- [logger](../wiki/service.Base#logger)
-- [metadata](../wiki/service.Base#metadata)
-- [name](../wiki/service.Base#name)
-- [originalSchema](../wiki/service.Base#originalschema)
-- [schema](../wiki/service.Base#schema)
-- [settings](../wiki/service.Base#settings)
-- [version](../wiki/service.Base#version)
+- [Promise](../wiki/@tau-mud.core.service.Base#promise)
+- [actions](../wiki/@tau-mud.core.service.Base#actions)
+- [broker](../wiki/@tau-mud.core.service.Base#broker)
+- [dependencies](../wiki/@tau-mud.core.service.Base#dependencies)
+- [fullName](../wiki/@tau-mud.core.service.Base#fullname)
+- [logger](../wiki/@tau-mud.core.service.Base#logger)
+- [metadata](../wiki/@tau-mud.core.service.Base#metadata)
+- [name](../wiki/@tau-mud.core.service.Base#name)
+- [originalSchema](../wiki/@tau-mud.core.service.Base#originalschema)
+- [schema](../wiki/@tau-mud.core.service.Base#schema)
+- [settings](../wiki/@tau-mud.core.service.Base#settings)
+- [version](../wiki/@tau-mud.core.service.Base#version)
 
 ### Methods
 
-- [\_init](../wiki/service.Base#_init)
-- [\_start](../wiki/service.Base#_start)
-- [\_stop](../wiki/service.Base#_stop)
-- [applyMixins](../wiki/service.Base#applymixins)
-- [emitLocalEventHandler](../wiki/service.Base#emitlocaleventhandler)
-- [mergeSchemaActions](../wiki/service.Base#mergeschemaactions)
-- [mergeSchemaDependencies](../wiki/service.Base#mergeschemadependencies)
-- [mergeSchemaEvents](../wiki/service.Base#mergeschemaevents)
-- [mergeSchemaHooks](../wiki/service.Base#mergeschemahooks)
-- [mergeSchemaLifecycleHandlers](../wiki/service.Base#mergeschemalifecyclehandlers)
-- [mergeSchemaMetadata](../wiki/service.Base#mergeschemametadata)
-- [mergeSchemaMethods](../wiki/service.Base#mergeschemamethods)
-- [mergeSchemaSettings](../wiki/service.Base#mergeschemasettings)
-- [mergeSchemaUniqArray](../wiki/service.Base#mergeschemauniqarray)
-- [mergeSchemaUnknown](../wiki/service.Base#mergeschemaunknown)
-- [mergeSchemas](../wiki/service.Base#mergeschemas)
-- [parseServiceSchema](../wiki/service.Base#parseserviceschema)
-- [waitForServices](../wiki/service.Base#waitforservices)
-- [getVersionedFullName](../wiki/service.Base#getversionedfullname)
+- [\_init](../wiki/@tau-mud.core.service.Base#_init)
+- [\_start](../wiki/@tau-mud.core.service.Base#_start)
+- [\_stop](../wiki/@tau-mud.core.service.Base#_stop)
+- [applyMixins](../wiki/@tau-mud.core.service.Base#applymixins)
+- [emitLocalEventHandler](../wiki/@tau-mud.core.service.Base#emitlocaleventhandler)
+- [mergeSchemaActions](../wiki/@tau-mud.core.service.Base#mergeschemaactions)
+- [mergeSchemaDependencies](../wiki/@tau-mud.core.service.Base#mergeschemadependencies)
+- [mergeSchemaEvents](../wiki/@tau-mud.core.service.Base#mergeschemaevents)
+- [mergeSchemaHooks](../wiki/@tau-mud.core.service.Base#mergeschemahooks)
+- [mergeSchemaLifecycleHandlers](../wiki/@tau-mud.core.service.Base#mergeschemalifecyclehandlers)
+- [mergeSchemaMetadata](../wiki/@tau-mud.core.service.Base#mergeschemametadata)
+- [mergeSchemaMethods](../wiki/@tau-mud.core.service.Base#mergeschemamethods)
+- [mergeSchemaSettings](../wiki/@tau-mud.core.service.Base#mergeschemasettings)
+- [mergeSchemaUniqArray](../wiki/@tau-mud.core.service.Base#mergeschemauniqarray)
+- [mergeSchemaUnknown](../wiki/@tau-mud.core.service.Base#mergeschemaunknown)
+- [mergeSchemas](../wiki/@tau-mud.core.service.Base#mergeschemas)
+- [parseServiceSchema](../wiki/@tau-mud.core.service.Base#parseserviceschema)
+- [waitForServices](../wiki/@tau-mud.core.service.Base#waitforservices)
+- [getVersionedFullName](../wiki/@tau-mud.core.service.Base#getversionedfullname)
 
 ## Constructors
 

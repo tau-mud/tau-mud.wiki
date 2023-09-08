@@ -1,17 +1,19 @@
 # Namespace: service
 
+[@tau-mud/core](../wiki/@tau-mud.core).service
+
 ## Table of contents
 
 ### Classes
 
-- [Base](../wiki/service.Base)
+- [Base](../wiki/@tau-mud.core.service.Base)
 
 ### Functions
 
-- [action](../wiki/service#action)
-- [after](../wiki/service#after)
-- [before](../wiki/service#before)
-- [error](../wiki/service#error)
+- [action](../wiki/@tau-mud.core.service#action)
+- [after](../wiki/@tau-mud.core.service#after)
+- [before](../wiki/@tau-mud.core.service#before)
+- [error](../wiki/@tau-mud.core.service#error)
 
 ## Functions
 

@@ -1,65 +1,64 @@
-# Interface: ITauOptions
+# Interface: IPlugin
 
-[config](../wiki/config).ITauOptions
+[@tau-mud/core](../wiki/@tau-mud.core).[config](../wiki/@tau-mud.core.config).IPlugin
 
-The options to configure a Tau MUD process with. This is a superset of the
-[Moleculer BrokerOptions](https://moleculer.services/docs/0.14/broker.html#Broker-options).
+A plugin is the primary way to extend the functionality of a Tau MUD process. Plugins simply extend the options
+available to configure a Tau MUD process with. You can hook into the startup and shutdown of the process by
+using the `created`, `started`, and `stopped` hooks. If defined on the plugin they will be called at the
+appropriate time.
 
 ## Hierarchy
 
 - `Partial`<`BrokerOptions`\>
 
-  ↳ **`ITauOptions`**
+  ↳ **`IPlugin`**
 
 ## Table of contents
 
 ### Properties
 
-- [ContextFactory](../wiki/config.ITauOptions#contextfactory)
-- [Promise](../wiki/config.ITauOptions#promise)
-- [ServiceFactory](../wiki/config.ITauOptions#servicefactory)
-- [bulkhead](../wiki/config.ITauOptions#bulkhead)
-- [cacher](../wiki/config.ITauOptions#cacher)
-- [circuitBreaker](../wiki/config.ITauOptions#circuitbreaker)
-- [contextParamsCloning](../wiki/config.ITauOptions#contextparamscloning)
-- [created](../wiki/config.ITauOptions#created)
-- [dependencyInterval](../wiki/config.ITauOptions#dependencyinterval)
-- [dependencyTimeout](../wiki/config.ITauOptions#dependencytimeout)
-- [disableBalancer](../wiki/config.ITauOptions#disablebalancer)
-- [errorHandler](../wiki/config.ITauOptions#errorhandler)
-- [errorRegenerator](../wiki/config.ITauOptions#errorregenerator)
-- [heartbeatInterval](../wiki/config.ITauOptions#heartbeatinterval)
-- [heartbeatTimeout](../wiki/config.ITauOptions#heartbeattimeout)
-- [hotReload](../wiki/config.ITauOptions#hotreload)
-- [internalMiddlewares](../wiki/config.ITauOptions#internalmiddlewares)
-- [internalServices](../wiki/config.ITauOptions#internalservices)
-- [logLevel](../wiki/config.ITauOptions#loglevel)
-- [logger](../wiki/config.ITauOptions#logger)
-- [maxCallLevel](../wiki/config.ITauOptions#maxcalllevel)
-- [maxSafeObjectSize](../wiki/config.ITauOptions#maxsafeobjectsize)
-- [metadata](../wiki/config.ITauOptions#metadata)
-- [metrics](../wiki/config.ITauOptions#metrics)
-- [middlewares](../wiki/config.ITauOptions#middlewares)
-- [namespace](../wiki/config.ITauOptions#namespace)
-- [nodeID](../wiki/config.ITauOptions#nodeid)
-- [plugins](../wiki/config.ITauOptions#plugins)
-- [registry](../wiki/config.ITauOptions#registry)
-- [replCommands](../wiki/config.ITauOptions#replcommands)
-- [replDelimiter](../wiki/config.ITauOptions#repldelimiter)
-- [requestTimeout](../wiki/config.ITauOptions#requesttimeout)
-- [retryPolicy](../wiki/config.ITauOptions#retrypolicy)
-- [serializer](../wiki/config.ITauOptions#serializer)
-- [settings](../wiki/config.ITauOptions#settings)
-- [skipProcessEventRegistration](../wiki/config.ITauOptions#skipprocesseventregistration)
-- [started](../wiki/config.ITauOptions#started)
-- [stopped](../wiki/config.ITauOptions#stopped)
-- [tracing](../wiki/config.ITauOptions#tracing)
-- [tracking](../wiki/config.ITauOptions#tracking)
-- [transit](../wiki/config.ITauOptions#transit)
-- [transporter](../wiki/config.ITauOptions#transporter)
-- [uidGenerator](../wiki/config.ITauOptions#uidgenerator)
-- [unique](../wiki/config.ITauOptions#unique)
-- [validator](../wiki/config.ITauOptions#validator)
+- [ContextFactory](../wiki/@tau-mud.core.config.IPlugin#contextfactory)
+- [Promise](../wiki/@tau-mud.core.config.IPlugin#promise)
+- [ServiceFactory](../wiki/@tau-mud.core.config.IPlugin#servicefactory)
+- [bulkhead](../wiki/@tau-mud.core.config.IPlugin#bulkhead)
+- [cacher](../wiki/@tau-mud.core.config.IPlugin#cacher)
+- [circuitBreaker](../wiki/@tau-mud.core.config.IPlugin#circuitbreaker)
+- [contextParamsCloning](../wiki/@tau-mud.core.config.IPlugin#contextparamscloning)
+- [created](../wiki/@tau-mud.core.config.IPlugin#created)
+- [dependencyInterval](../wiki/@tau-mud.core.config.IPlugin#dependencyinterval)
+- [dependencyTimeout](../wiki/@tau-mud.core.config.IPlugin#dependencytimeout)
+- [disableBalancer](../wiki/@tau-mud.core.config.IPlugin#disablebalancer)
+- [errorHandler](../wiki/@tau-mud.core.config.IPlugin#errorhandler)
+- [errorRegenerator](../wiki/@tau-mud.core.config.IPlugin#errorregenerator)
+- [heartbeatInterval](../wiki/@tau-mud.core.config.IPlugin#heartbeatinterval)
+- [heartbeatTimeout](../wiki/@tau-mud.core.config.IPlugin#heartbeattimeout)
+- [hotReload](../wiki/@tau-mud.core.config.IPlugin#hotreload)
+- [internalMiddlewares](../wiki/@tau-mud.core.config.IPlugin#internalmiddlewares)
+- [internalServices](../wiki/@tau-mud.core.config.IPlugin#internalservices)
+- [logLevel](../wiki/@tau-mud.core.config.IPlugin#loglevel)
+- [logger](../wiki/@tau-mud.core.config.IPlugin#logger)
+- [maxCallLevel](../wiki/@tau-mud.core.config.IPlugin#maxcalllevel)
+- [maxSafeObjectSize](../wiki/@tau-mud.core.config.IPlugin#maxsafeobjectsize)
+- [metadata](../wiki/@tau-mud.core.config.IPlugin#metadata)
+- [metrics](../wiki/@tau-mud.core.config.IPlugin#metrics)
+- [middlewares](../wiki/@tau-mud.core.config.IPlugin#middlewares)
+- [namespace](../wiki/@tau-mud.core.config.IPlugin#namespace)
+- [nodeID](../wiki/@tau-mud.core.config.IPlugin#nodeid)
+- [registry](../wiki/@tau-mud.core.config.IPlugin#registry)
+- [replCommands](../wiki/@tau-mud.core.config.IPlugin#replcommands)
+- [replDelimiter](../wiki/@tau-mud.core.config.IPlugin#repldelimiter)
+- [requestTimeout](../wiki/@tau-mud.core.config.IPlugin#requesttimeout)
+- [retryPolicy](../wiki/@tau-mud.core.config.IPlugin#retrypolicy)
+- [serializer](../wiki/@tau-mud.core.config.IPlugin#serializer)
+- [skipProcessEventRegistration](../wiki/@tau-mud.core.config.IPlugin#skipprocesseventregistration)
+- [started](../wiki/@tau-mud.core.config.IPlugin#started)
+- [stopped](../wiki/@tau-mud.core.config.IPlugin#stopped)
+- [tracing](../wiki/@tau-mud.core.config.IPlugin#tracing)
+- [tracking](../wiki/@tau-mud.core.config.IPlugin#tracking)
+- [transit](../wiki/@tau-mud.core.config.IPlugin#transit)
+- [transporter](../wiki/@tau-mud.core.config.IPlugin#transporter)
+- [uidGenerator](../wiki/@tau-mud.core.config.IPlugin#uidgenerator)
+- [validator](../wiki/@tau-mud.core.config.IPlugin#validator)
 
 ## Properties
 
@@ -441,18 +440,6 @@ node_modules/moleculer/index.d.ts:978
 
 ___
 
-### plugins
-
-• `Optional` **plugins**: [`IPlugin`](../wiki/config.IPlugin)[]
-
-A list of plugins to load into the process.
-
-#### Defined in
-
-[packages/core/src/config/ITauOptions.ts:21](https://github.com/tau-mud/tau-mud/blob/2665f03/packages/core/src/config/ITauOptions.ts#L21)
-
-___
-
 ### registry
 
 • `Optional` **registry**: `BrokerRegistryOptions`
@@ -534,18 +521,6 @@ Partial.serializer
 #### Defined in
 
 node_modules/moleculer/index.d.ts:1009
-
-___
-
-### settings
-
-• `Optional` **settings**: [`ITauSettings`](../wiki/config.ITauSettings)
-
-Tau MUD Engine settings. This will be loaded into the `settings` service.
-
-#### Defined in
-
-[packages/core/src/config/ITauOptions.ts:26](https://github.com/tau-mud/tau-mud/blob/2665f03/packages/core/src/config/ITauOptions.ts#L26)
 
 ___
 
@@ -669,20 +644,6 @@ Partial.uidGenerator
 #### Defined in
 
 node_modules/moleculer/index.d.ts:1004
-
-___
-
-### unique
-
-• `Optional` **unique**: `boolean`
-
-If set to `true`, the nodeID will remain unchanged this will enforce only a single copy of the process to run on
-the same cluster. If set to `false` or is not set, the nodeID will be appended with the process ID of the current
-process. This will allow multiple copies of the process to run on the same cluster.
-
-#### Defined in
-
-[packages/core/src/config/ITauOptions.ts:16](https://github.com/tau-mud/tau-mud/blob/2665f03/packages/core/src/config/ITauOptions.ts#L16)
 
 ___
 
