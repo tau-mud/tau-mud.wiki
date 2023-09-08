@@ -449,7 +449,7 @@ A list of plugins to load into the process.
 
 #### Defined in
 
-[packages/core/src/Configure/Configure.ts:29](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Configure/Configure.ts#L29)
+[packages/core/src/Configure/Configure.ts:29](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Configure/Configure.ts#L29)
 
 ___
 
@@ -545,7 +545,7 @@ Tau MUD Engine settings. This will be loaded into the `settings` service.
 
 #### Defined in
 
-[packages/core/src/Configure/Configure.ts:34](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Configure/Configure.ts#L34)
+[packages/core/src/Configure/Configure.ts:34](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Configure/Configure.ts#L34)
 
 ___
 
@@ -682,7 +682,7 @@ process. This will allow multiple copies of the process to run on the same clust
 
 #### Defined in
 
-[packages/core/src/Configure/Configure.ts:24](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Configure/Configure.ts#L24)
+[packages/core/src/Configure/Configure.ts:24](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Configure/Configure.ts#L24)
 
 ___
 

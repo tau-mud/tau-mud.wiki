@@ -37,4 +37,4 @@ Configure a Tau MUD process.
 
 #### Defined in
 
-[packages/core/src/Configure/Configure.ts:62](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Configure/Configure.ts#L62)
+[packages/core/src/Configure/Configure.ts:62](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Configure/Configure.ts#L62)

@@ -24,4 +24,4 @@ Individual services can be configured here. The values here will be deep merged 
 
 #### Defined in
 
-[packages/core/src/Configure/Configure.ts:45](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Configure/Configure.ts#L45)
+[packages/core/src/Configure/Configure.ts:45](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Configure/Configure.ts#L45)

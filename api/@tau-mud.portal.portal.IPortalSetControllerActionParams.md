@@ -27,7 +27,7 @@ The name of the controller to set.
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:81](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L81)
+[tau-mud/packages/portal/src/portal/Base.ts:81](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L81)
 
 ___
 

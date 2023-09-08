@@ -50,7 +50,7 @@ be used as the action name.
 
 #### Defined in
 
-[packages/core/src/Service/action.ts:14](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Service/action.ts#L14)
+[packages/core/src/Service/action.ts:14](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Service/action.ts#L14)
 
 ___
 
@@ -86,7 +86,7 @@ This decorator adds an after hook for provided action name to the service.
 
 #### Defined in
 
-[packages/core/src/Service/after.ts:13](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Service/after.ts#L13)
+[packages/core/src/Service/after.ts:13](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Service/after.ts#L13)
 
 ___
 
@@ -122,7 +122,7 @@ This decorator adds a before hook for provided action name to the service.
 
 #### Defined in
 
-[packages/core/src/Service/before.ts:13](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Service/before.ts#L13)
+[packages/core/src/Service/before.ts:13](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Service/before.ts#L13)
 
 ___
 
@@ -158,4 +158,4 @@ This decorator adds a error hook for provided action name to the service.
 
 #### Defined in
 
-[packages/core/src/Service/error.ts:13](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Service/error.ts#L13)
+[packages/core/src/Service/error.ts:13](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Service/error.ts#L13)

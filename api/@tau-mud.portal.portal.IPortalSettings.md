@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:24](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L24)
+[tau-mud/packages/portal/src/portal/Base.ts:24](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L24)

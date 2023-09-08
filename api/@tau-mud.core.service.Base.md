@@ -228,7 +228,7 @@ MoleculerService.name
 
 #### Defined in
 
-[packages/core/src/Service/Base.ts:40](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Service/Base.ts#L40)
+[packages/core/src/Service/Base.ts:40](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Service/Base.ts#L40)
 
 ___
 
@@ -270,7 +270,7 @@ MoleculerService.settings
 
 #### Defined in
 
-[packages/core/src/Service/Base.ts:41](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/core/src/Service/Base.ts#L41)
+[packages/core/src/Service/Base.ts:41](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/core/src/Service/Base.ts#L41)
 
 ___
 

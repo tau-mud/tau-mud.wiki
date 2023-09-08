@@ -40,7 +40,14 @@ how their connection interactions should be processed .i.e. the current controll
 | [writeLine](../wiki/@tau-mud.portal.portal.Base#writeline) | [IPortalWriteActionParams](../wiki/@tau-mud.portal.portal.IPortalWriteActionParams) | No | `public` | Write a line of data to a connection. |
 | [writeLines](../wiki/@tau-mud.portal.portal.Base#writelines) | [IPortalWriteActionParams](../wiki/@tau-mud.portal.portal.IPortalWriteActionParams) | No | `public` | Write multiple lines of data to a connection. |
 
-### Events
+### Emitted Events
+| Event | Payload | Emit/Broadcast | Description |
+| ----- | ------- | -------------- | ----------- |
+| `portal.connected` | [IPortalActionParams](../wiki/@tau-mud.portal.portal.IPortalActionParams) | Emit | Emitted when a connection is established. |
+| `portal.disconnected` | [IPortalActionParams](../wiki/@tau-mud.portal.portal.IPortalActionParams) | Emit | Emitted when a connection is terminated. |
+| `portal.metadata.deleted` | [IPortalDeleteMetadataActionParams](../wiki/@tau-mud.portal.portal.IPortalDeleteMetadataActionParams) | Emit | Emitted when metadata is deleted. |
+| `portal.metadata.set` | ISetMetadataActionParams | Emit | Emitted when metadata is set. |
+| `portal.timeout` | [IPortalActionParams](../wiki/@tau-mud.portal.portal.IPortalActionParams) | Emit | Emitted when a connection times out. |
 
 ## Hierarchy
 
@@ -236,7 +243,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:133](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L133)
+[tau-mud/packages/portal/src/portal/Base.ts:140](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L140)
 
 ___
 
@@ -284,7 +291,7 @@ ___
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:134](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L134)
+[tau-mud/packages/portal/src/portal/Base.ts:141](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L141)
 
 ___
 
@@ -400,7 +407,7 @@ Override this action with the Portal specific method of deleting metadata.
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:167](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L167)
+[tau-mud/packages/portal/src/portal/Base.ts:174](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L174)
 
 ___
 
@@ -451,7 +458,7 @@ The error hook is used to ensure the client is notified if an error occurs while
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:144](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L144)
+[tau-mud/packages/portal/src/portal/Base.ts:151](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L151)
 
 ___
 
@@ -473,7 +480,7 @@ Override this action with the Portal specific method of getting all metadata for
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:192](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L192)
+[tau-mud/packages/portal/src/portal/Base.ts:199](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L199)
 
 ___
 
@@ -495,7 +502,7 @@ Override this action with the Portal specific method of getting a specific metad
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:210](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L210)
+[tau-mud/packages/portal/src/portal/Base.ts:217](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L217)
 
 ___
 
@@ -517,7 +524,7 @@ Override this action with the Portal specific method of merging an object into t
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:229](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L229)
+[tau-mud/packages/portal/src/portal/Base.ts:236](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L236)
 
 ___
 
@@ -836,7 +843,7 @@ Override this action the Portal specific implementation of handling a new connec
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:261](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L261)
+[tau-mud/packages/portal/src/portal/Base.ts:268](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L268)
 
 ___
 
@@ -860,7 +867,7 @@ to the controller for processing.
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:310](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L310)
+[tau-mud/packages/portal/src/portal/Base.ts:317](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L317)
 
 ___
 
@@ -882,7 +889,7 @@ Override this action with the Portal specific implementation of handling a clien
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:341](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L341)
+[tau-mud/packages/portal/src/portal/Base.ts:348](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L348)
 
 ___
 
@@ -904,7 +911,7 @@ Override this action with the Portal specific implementation of handling a clien
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:357](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L357)
+[tau-mud/packages/portal/src/portal/Base.ts:364](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L364)
 
 ___
 
@@ -950,7 +957,7 @@ Sets the controller for a connection.
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:372](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L372)
+[tau-mud/packages/portal/src/portal/Base.ts:379](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L379)
 
 ___
 
@@ -972,7 +979,7 @@ Override this action with the Portal specific method of setting a specific metad
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:426](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L426)
+[tau-mud/packages/portal/src/portal/Base.ts:433](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L433)
 
 ___
 
@@ -1022,7 +1029,7 @@ Override this action with the Portal specific implementation of writing data to 
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:457](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L457)
+[tau-mud/packages/portal/src/portal/Base.ts:464](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L464)
 
 ___
 
@@ -1044,7 +1051,7 @@ Writes a line of data to the client socket.
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:476](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L476)
+[tau-mud/packages/portal/src/portal/Base.ts:483](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L483)
 
 ___
 
@@ -1066,7 +1073,7 @@ Writes multiple lines of data to the client socket.
 
 #### Defined in
 
-[tau-mud/packages/portal/src/portal/Base.ts:503](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/portal/Base.ts#L503)
+[tau-mud/packages/portal/src/portal/Base.ts:510](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/portal/Base.ts#L510)
 
 ___
 

@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[tau-mud/packages/portal/src/Plugin.ts:3](https://github.com/tau-mud/tau-mud/blob/a697ecf/packages/portal/src/Plugin.ts#L3)
+[tau-mud/packages/portal/src/Plugin.ts:3](https://github.com/tau-mud/tau-mud/blob/0518e41/packages/portal/src/Plugin.ts#L3)
