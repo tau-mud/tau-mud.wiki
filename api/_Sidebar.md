@@ -1,13 +1,9 @@
-## Tau MUD Engine
+## @tau-mud/core
 
 - [Home](../wiki/Home)
-
-### Modules
-
-- [@tau-mud/core](../wiki/@tau-mud.core)
-- [@tau-mud/portal](../wiki/@tau-mud.portal)
+- [Exports](../wiki/Exports)
 
 ### Namespaces
 
-- [service](../wiki/@tau-mud.core.service)
-- [portal](../wiki/@tau-mud.portal.portal)
+- [config](../wiki/config)
+- [service](../wiki/service)
